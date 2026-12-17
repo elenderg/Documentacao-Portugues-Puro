@@ -13,7 +13,7 @@ Atribua "João" para uma string.
 Ao se deparar com a linha acima, o compilador executa as seguintes ações:
 
 1. O compilador busca o tipo no catálogo de tipos (neste caso o tipo é denominado "string").
-2. Ao encotrar o tipo, atribui o nome do tipo (string, neste caso) para o nome da variável.
+2. Ao encontrar o tipo, atribui o nome do tipo (string, neste caso) para o nome da variável.
 3. Inicializa  a variável com o valor informado.
 
 {% hint style="info" %}
