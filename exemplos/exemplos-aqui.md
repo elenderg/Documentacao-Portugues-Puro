@@ -24,7 +24,7 @@ Rotina para que se execute o programa:
   Feche o programa.
 ```
 
-<figure><img src="../.gitbook/assets/image (4).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7).png" alt="" width="563"><figcaption></figcaption></figure>
 
 O resultado é o seguinte:
 

@@ -53,5 +53,14 @@ O ambiente de desenvolvimento integrado pode variar dependendo da escolha do IDE
 Uma ferramenta útil para explorar as capacidades o Português Puro é o [Ambiente de desenvolvimento integrado](https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado) (ADI), denominado [PAL-1000](https://github.com/elenderg/PAL-1000) que permite escrever, compilar e executar códigos em Português Puro. Seu código-fonte foi escrito 100% em Português Puro com o objetivo de demonstrar as capacidades da linguagem, servindo assim como uma [_Prova de Conceito_](https://pt.wikipedia.org/wiki/Prova_de_conceito).
 {% endhint %}
 
+Para compilar um programa, basta invocar o compilador através da linha de comando, informando o PATH do projeto a ser compilado.
 
+\
+Exemplo:
+
+`C:\compilador.exe D:\nome do projeto\`
+
+{% hint style="warning" %}
+Observação: Todos os arquivos que irão ser compilados devem estar no mesmo diretório e devem possuir a extensão .pop
+{% endhint %}
 

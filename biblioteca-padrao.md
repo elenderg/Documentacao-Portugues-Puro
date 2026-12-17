@@ -23,7 +23,7 @@ A Biblioteca padrão contém definições de tipos, variáveis globais e rotinas
   * [Trigonometria Racional](https://pt.wikipedia.org/wiki/Trigonometria_racional)
 
 {% hint style="info" %}
-É necessário que o arquivo <mark style="color:blue;">`Biblioteca padrão`</mark> esteja na mesma pasta do programa a ser compilado.&#x20;
+É necessário que o arquivo <mark style="color:blue;">`Biblioteca padrão.pop`</mark> esteja na mesma pasta do programa a ser compilado.&#x20;
 {% endhint %}
 
 

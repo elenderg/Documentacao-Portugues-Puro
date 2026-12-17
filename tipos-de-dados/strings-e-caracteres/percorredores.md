@@ -1,6 +1,6 @@
 # Percorredores
 
-Um "percorredor" é uma estrutura usada para analisar strings (fazer o parsing) . Para entendê-lo, você deve estar familiarizado com o conceito "[strings](../../strings-e-caracteres.md#strings)" e "[subtextos](subtextos.md)".
+Um "percorredor" é uma estrutura usada para analisar strings (fazer o parsing) . Para entendê-lo, você deve estar familiarizado com o conceito "[strings](./#strings)" e "[subtextos](subtextos.md)".
 
 Parsing é o ato de percorrer um bloco de texto, um pedaço de cada vez, onde um pedaço pode ser tão pequeno quanto uma letra ou tão grande quanto o bloco inteiro.&#x20;
 
@@ -50,7 +50,7 @@ Neste momento, os membros do percorredor ficarão assim:
 * segmento inicial = "**The**"
 * segmento final = "**quick brown fox jumps over the lazy dog"**
 
-Se reperirmos o comando, os membros do percorredor ficarão assim:
+Se repetirmos o comando, os membros do percorredor ficarão assim:
 
 * cópia da string original = "**The quick brown fox jumps over the lazy dog"**
 * segmento inicial = "**quick**"
