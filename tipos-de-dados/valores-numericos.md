@@ -14,15 +14,15 @@ A linguagem trabalha com os seguintes valores numéricos:
 
 Bytes são valores numéricos que ocupam 8 [bits ](https://en.wikipedia.org/wiki/Bit)de memória. Bytes e [estruturas](estruturas-e-unioes-de-dados/) são um [tipo de dado primitivo](https://en.wikipedia.org/wiki/Primitive_data_type) a partir do qual são construídos todos os outros tipos da linguagem.
 
-Seu intervalo de valores vai de 0 a 255.&#x20;
+Seu intervalo de valores vai de 0 a 255.
 
-A Biblioteca padrão possui rotinas para efetuar operações aritméticas comuns em bytes (e nos demais tipos numéricos abaixo), tais como soma, subtração, multiplicação e divisões inteiras.&#x20;
+A Biblioteca padrão possui rotinas para efetuar operações aritméticas comuns em bytes (e nos demais tipos numéricos abaixo), tais como soma, subtração, multiplicação e divisões inteiras.
 
 ## [Words](https://pt.wikipedia.org/wiki/Palavra_\(ci%C3%AAncia_da_computa%C3%A7%C3%A3o\)) (Palavras)
 
-As words são compostas por 2 bytes e, consequentemente, ocupam 16 bits de espaço em memória.&#x20;
+As words são compostas por 2 bytes e, consequentemente, ocupam 16 bits de espaço em memória.
 
-Words possuem o funcionamento similar ao dos números inteiros, porém seu intervalo de valores vai de -32768 a +32767.&#x20;
+Words possuem o funcionamento similar ao dos números inteiros, porém seu intervalo de valores vai de -32768 a +32767.
 
 Devido às particularidades da arquitetura Windows/Intel x86, os bits em cada um dos bytes da word são armazenados na forma "[little-endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))" (da esquerda para a direita), porém os bytes em si são armazenados de forma inversa (ou seja, na forma "[big endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))").
 
@@ -30,7 +30,7 @@ Devido às particularidades da arquitetura Windows/Intel x86, os bits em cada um
 
 ## Números inteiros
 
-Um "número" consiste em dígitos, que podem estar precedidos de um sinal positivo ou negativo. Exemplos:&#x20;
+Um "número" consiste em dígitos, que podem estar precedidos de um sinal positivo ou negativo. Exemplos:
 
 <mark style="color:blue;">`0`</mark>
 
@@ -58,9 +58,9 @@ O intervalo de valores do tipo número começa no número -2147483648 chegando a
 
 ## Números fracionários
 
-Uma fração é um número seguido de uma barra e um número sem sinal.&#x20;
+Uma fração é um número seguido de uma barra e um número sem sinal.
 
-Exemplos:&#x20;
+Exemplos:
 
 <mark style="color:blue;">`335/113`</mark>
 
@@ -75,8 +75,6 @@ Uma fração é uma estrutura com
   Um numerador e
   Um denominador.
 ```
-
-
 
 ## Números mistos
 
@@ -121,9 +119,9 @@ Os endereços de memória são armazenados em ponteiros de 32 bits, de trás par
 
 Existem 2 valores booleanos:
 
-<mark style="color:blue;">`sim`</mark> (valor 1)  e  <mark style="color:blue;">`não`</mark> (valor 0).
+<mark style="color:blue;">`sim`</mark> (valor 1) e <mark style="color:blue;">`não`</mark> (valor 0).
 
-Eles têm 32 bits, mas apenas o bit mais à direita é usado. Na verdade, é o oitavo bit a partir da esquerda, mas você pode pensar nele como o mais à direita. O compilador interpreta 0 como “não” e 1 como “sim”.  Você pode desativar um sinalizador para indicar "não" ou ativar um sinalizador para indicar "sim".
+Eles têm 32 bits, mas apenas o bit mais à direita é usado. Na verdade, é o oitavo bit a partir da esquerda, mas você pode pensar nele como o mais à direita. O compilador interpreta 0 como “não” e 1 como “sim”. Você pode desativar um sinalizador para indicar "não" ou ativar um sinalizador para indicar "sim".
 
 ### Valores escalares
 
@@ -131,7 +129,7 @@ Em certas situações, pode ser necessário criar um tipo cujo valor corresponde
 
 `Um milissegundo é um número.`
 
-Na linha acima criamos um novo tipo, denominado `milissegundo`, este sendo um derivado do tipo `número`.&#x20;
+Na linha acima criamos um novo tipo, denominado `milissegundo`, este sendo um derivado do tipo `número`.
 
 A partir daí, poderíamos criar todos os tipos derivados do tipo `milissegundo`, como sendo derivados do mesmo. Exemplo:
 
@@ -142,3 +140,47 @@ Um dia são 24 horas.
 </code></pre>
 
 Já que definimos um segundo como sendo igual a 1000 milissegundos, cada vez que criarmos uma variável do tipo `segundo`, o compilador automaticamente multiplicará o valor desta variável por 1000 quando tentarmos atribuíla com o tipo `milissegundos`.
+
+Imagine que você queira fazer uma caixa com 100 pixels de largura e 200 pixels de altura.
+
+Você provavelmente invocaria a rotina usando uma sintaxe similar à abaixo:
+
+`Faça uma caixa com 100 pixels por 200 pixels.`
+
+Embora sintaticamente o código esteja correto, para podermos utilizar o termo pixels como unidade de medida (isto é, usar um termo logo após um valor numérico), primeiramente precisamos informar ao compilador que o termo “pixels” se refere a uma unidade de medida. Para fazer isso, precisamos criar um tipo escalar.
+
+A sintaxe para declaração de tipos escalares é a seguinte:
+
+`<Artigo indefinido><tipo escalar><é|são><escala numérica><tipo base>.`
+
+Exemplo:
+
+`Um pixel são 15 twips.`
+
+Onde twip corresponde ao `<tipo base>` numérico definido anteriormente e \<escala numérica> corresponde a proporção de escala desejada.
+
+Em certas situações, pode ser necessário criar um tipo cujo valor corresponde a um múltiplo de um tipo base. Quando não existir uma unidade de medida correspondente, você pode criar uma variável com tipo numérico, por exemplo:
+
+`Um milissegundo é um número.`
+
+Na linha acima criamos um novo tipo (denominado milissegundo) este sendo um tipo derivado a partir do tipo base número.
+
+A partir daí, podemos criar os tipos escalares derivados do tipo milissegundo, por Exemplo:
+
+`Um segundo são 1000 milissegundos. \ Este é um tipo escalar`
+
+`Um minuto são 60 segundos.`
+
+`Uma hora são 60 minutos.`
+
+`Um dia são 24 horas.`
+
+Já que definimos um segundo como sendo igual a 1000 milissegundos, cada vez que criarmos uma variável do tipo segundo, o compilador automaticamente multiplicará o valor desta variável por 1000 ao realizar cálculos envolvendo milissegundos,e  assim por diante.
+
+Voltando ao exemplo inicial, para criar uma rotina que suporte tipos escalares, basta usar os tipos base no cabeçalho da rotina, usando a forma pluralizada do nome do tipo. Exemplo:
+
+`Rotina para que se faça uma caixa uns twips por uns outros twips:`
+
+Como o tipo pixel é um tipo derivado do tipo base twip, o compilador irá efetuar a identificação dos tipos de forma automática.
+
+<br>
