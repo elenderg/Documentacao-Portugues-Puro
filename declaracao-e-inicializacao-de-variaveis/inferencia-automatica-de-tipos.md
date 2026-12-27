@@ -26,7 +26,7 @@ Embora o tipo "segunda fração" não esteja definido em lugar algum, o compilad
 
 {% code overflow="wrap" %}
 ```
-Uma estrutura de strings é uma estrutrura com
+Uma estrutura de strings é uma estrutura com
   Uma primeira string,
   Uma segunda string,
   [...]
