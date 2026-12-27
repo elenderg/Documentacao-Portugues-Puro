@@ -123,7 +123,7 @@ Existem 2 valores booleanos:
 
 Eles têm 32 bits, mas apenas o bit mais à direita é usado. Na verdade, é o oitavo bit a partir da esquerda, mas você pode pensar nele como o mais à direita. O compilador interpreta 0 como “não” e 1 como “sim”. Você pode desativar um sinalizador para indicar "não" ou ativar um sinalizador para indicar "sim".
 
-### Valores escalares
+## Valores escalares
 
 Em certas situações, pode ser necessário criar um tipo cujo valor corresponde a um múltiplo de um tipo base. Por exemplo, sabemos que:
 
@@ -177,10 +177,14 @@ A partir daí, podemos criar os tipos escalares derivados do tipo milissegundo, 
 
 Já que definimos um segundo como sendo igual a 1000 milissegundos, cada vez que criarmos uma variável do tipo segundo, o compilador automaticamente multiplicará o valor desta variável por 1000 ao realizar cálculos envolvendo milissegundos,e  assim por diante.
 
-Voltando ao exemplo inicial, para criar uma rotina que suporte tipos escalares, basta usar os tipos base no cabeçalho da rotina, usando a forma pluralizada do nome do tipo. Exemplo:
+Para criar uma rotina que suporte tipos escalares (como o **pixel**, no exemplo inicial), basta usar o tipo ou seu respectivo tipo base no cabeçalho da rotina, usando a forma pluralizada do nome do tipo em questão. Exemplo:
 
-`Rotina para que se faça uma caixa uns twips por uns outros twips:`
+`Rotina para que se faça uma caixa`` `**`uns twips`**` ``por`` `**`uns outros twips`**`:`
 
-Como o tipo pixel é um tipo derivado do tipo base twip, o compilador irá efetuar a identificação dos tipos de forma automática.
+Neste caso, como o tipo **pixel** é um tipo derivado do tipo base **twip**, o compilador irá efetuar a identificação dos tipos de forma automática.
+
+Também poderíamos utilizar o nome do tipo diretamente, caso queiramos uma rotina mais específica:
+
+`Rotina para que se faça uma caixa`` `**`uns pixels`**` ``por`` `**`uns outros pixels`**`:`
 
 <br>
