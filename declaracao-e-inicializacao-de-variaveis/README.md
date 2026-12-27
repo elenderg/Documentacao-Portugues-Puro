@@ -15,7 +15,7 @@ Variáveis globais são declaradas com os seguintes artigos definidos:
 
 A sintaxe para declaração de variáveis é a seguinte:
 
-<mark style="color:blue;">**\<artigo definido>**</mark>**&#x20;**<mark style="color:purple;">**\<nome da variável>**</mark>**&#x20;('é'|'são')&#x20;**<mark style="color:red;">**\<artigo indefinido>**</mark>**&#x20;**<mark style="color:green;">**\<tipo da variável>**</mark><mark style="color:$info;">**'.'**</mark>
+<mark style="color:blue;">**\<artigo definido>**</mark> <mark style="color:purple;">**\<nome da variável>**</mark>**&#x20;('é'|'são')&#x20;**<mark style="color:red;">**\<artigo indefinido>**</mark> <mark style="color:green;">**\<tipo da variável>**</mark><mark style="color:$info;">**'.'**</mark>
 
 Exemplos:
 
@@ -27,7 +27,7 @@ As aspas duplas são um caractere.
 
 A sintaxe para declaração de variáveis seguido da inicialização é a seguinte:
 
-<mark style="color:blue;">**\<artigo definido>**</mark>**&#x20;**<mark style="color:purple;">**\<variável>**</mark>**&#x20;('é'|'são')&#x20;**<mark style="color:red;">**\<artigo indefinido>**</mark>**&#x20;**<mark style="color:green;">**\<tipo>**</mark>**'igual a'&#x20;**<mark style="background-color:orange;">**\<valor literal>**</mark><mark style="color:$info;">**'.'**</mark>
+<mark style="color:blue;">**\<artigo definido>**</mark> <mark style="color:purple;">**\<variável>**</mark>**&#x20;('é'|'são')&#x20;**<mark style="color:red;">**\<artigo indefinido>**</mark> <mark style="color:green;">**\<tipo>**</mark>**'igual a'&#x20;**<mark style="background-color:orange;">**\<valor literal>**</mark><mark style="color:$info;">**'.'**</mark>
 
 Exemplos:
 
@@ -49,7 +49,9 @@ Variáveis locais podem ser declaradas e inicializadas dentro de rotinas e funç
 
 A sintaxe para declaração de variáveis locais é a seguinte:
 
-<mark style="color:red;">**\<artigo indefinido>**</mark>**&#x20;**<mark style="color:green;">**\<tipo>**</mark>**(\<denominado>&#x20;**<mark style="color:$primary;">**\<nome da variável local>**</mark>**)?**<mark style="color:$info;">**'.'**</mark>
+<mark style="color:red;">**\<artigo indefinido>**</mark> <mark style="color:green;">**\<tipo>**</mark>**(\<denominado>&#x20;**<mark style="color:$primary;">**\<nome da variável local>**</mark>**)?**<mark style="color:$info;">**'.'**</mark>
+
+onde \<denominado> inclui suas respectivas felxões de gênero e número.
 
 Exemplos:
 
@@ -59,4 +61,3 @@ Atribua "João" para uma string denominada nome do usuário.
 Ative um sinalizador denominado status.
 Atribua $DEADBEEF para uma cifra hexadecimal denominada exemplo.
 ```
-
