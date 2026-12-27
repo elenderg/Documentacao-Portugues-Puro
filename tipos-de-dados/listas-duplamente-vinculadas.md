@@ -24,7 +24,7 @@ Uma estrutura de versos é uma estrutura com
   Uma string.
 ```
 
-Na Biblioteca padrão existem rotinas diversas para trabalhar com listas.&#x20;
+Na Biblioteca padrão existem rotinas diversas para trabalhar com listas.
 
 Exemplos:
 
@@ -45,11 +45,11 @@ REMOVA uma lista desde umas listas.
 
 Exemplo de utilização:
 
-&#x20;<mark style="color:blue;">`Acrescente o verso para os versos.`</mark>
+<mark style="color:blue;">`Acrescente o verso para os versos.`</mark>
 
 <mark style="color:blue;">`Insira o verso após os outros versos.`</mark>
 
-&#x20;<mark style="color:blue;">`Remova o verso desde os versos.`</mark>
+<mark style="color:blue;">`Remova o verso desde os versos.`</mark>
 
 A Biblioteca padrão também aceita o comando
 
@@ -71,7 +71,7 @@ Exemplo de desalocação:
 <mark style="color:purple;">**Perceba que ao destruir uma lista, todos os seus elementos (excluindo ponteiros) são destruídos juntamente com ela.**</mark>
 {% endhint %}
 
-Para evitar este q, utilize a palavra-chave "**(referência)"** após o nome do elemento. Isto indicará ao compilador que o campo trata-se de um ponteiro apenas.
+Caso algum campo da lista também seja um tipo de alocação manual e este tipo não deva ser desalocado de forma conjunta com a liberação da lista, é possível utilizar a palavra-chave "**(referência)"** após o nome do elemento. Isto indicará ao compilador que o campo trata-se de um ponteiro para o tipo.
 
 Exemplos:
 
