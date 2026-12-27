@@ -233,6 +233,6 @@ Por esse motivo, expressões como:
 
 `A última aba destas abas.`
 
-funcionam mesmo que esses membros não tenham sido declarados explicitamente.
+funcionam muito embora esses membros não tenham sido declarados explicitamente pelo programador.
 
 <br>
