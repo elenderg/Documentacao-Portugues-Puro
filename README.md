@@ -23,22 +23,15 @@ Este guia recomenda que você possua alguma experiência prévia em linguagens c
 
 ## O que é Português Puro?
 
-Português Puro é uma linguagem de programação de alto nível, ou seja é uma linguagem que permite criar programas utilizando um alto nível de abstração.
+Português Puro é uma linguagem de programação de alto nível, que permite criar programas com maior nível de abstração.
 
-Português Puro possui uma biblioteca padrão que contém diversos tipos de dados, tais como:&#x20;
+O [sistema de tipos](tipos-de-dados/README.md) inclui números, texto, estruturas e coleções. A [biblioteca padrão](biblioteca-padrao.md) oferece rotinas para trabalhar com esses tipos e com recursos do sistema.
 
-* Números inteiros;
-* Números fracionários;
-* Caracteres;
-* Strings;
-* Listas duplamente encadeadas;
-* Estruturas.
-
-Além de possuir um conjunto de elementos essenciais que compõem o cerne da linguagem, incluindo operadores, estruturas de controle e declarações. O compilador e a Biblioteca padrão do Português Puro podem ser expandidos para uma variedade de finalidades, permitindo, assim, a extensão da linguagem.
+O núcleo da linguagem também inclui operadores, estruturas de controle e declarações. O compilador e a biblioteca padrão podem ser expandidos para diferentes finalidades.
 
 ## Começando a programar com Português Puro
 
-Para iniciar a aprendizagem da linguagem Português Puro, você precisará de um ambiente de desenvolvimento adequado.&#x20;
+Para começar a aprender Português Puro, você precisará de um ambiente de desenvolvimento adequado.
 
 Aqui está uma breve introdução sobre como dar seus primeiros passos com o Português Puro:
 
@@ -50,7 +43,7 @@ Aqui está uma breve introdução sobre como dar seus primeiros passos com o Por
 O ambiente de desenvolvimento integrado pode variar dependendo da escolha do IDE, mas todos eles oferecem recursos semelhantes para escrever, compilar e executar o código.
 
 {% hint style="info" %}
-Uma ferramenta útil para explorar as capacidades o Português Puro é o [Ambiente de desenvolvimento integrado](https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado) (ADI), denominado [PAL-1000](https://github.com/elenderg/PAL-1000) que permite escrever, compilar e executar códigos em Português Puro. Seu código-fonte foi escrito 100% em Português Puro com o objetivo de demonstrar as capacidades da linguagem, servindo assim como uma [_Prova de Conceito_](https://pt.wikipedia.org/wiki/Prova_de_conceito).
+Uma ferramenta útil para explorar as capacidades do Português Puro é o [Ambiente de Desenvolvimento Integrado](https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado) (ADI) [PAL-1000](https://github.com/elenderg/PAL-1000), que permite escrever, compilar e executar programas na linguagem. Seu código-fonte foi escrito inteiramente em Português Puro para demonstrar as capacidades da linguagem como uma [_prova de conceito_](https://pt.wikipedia.org/wiki/Prova_de_conceito).
 {% endhint %}
 
 Para compilar um programa, basta invocar o compilador através da linha de comando, informando o PATH do projeto a ser compilado.
@@ -61,6 +54,6 @@ Exemplo:
 `C:\compilador.exe D:\nome do projeto\`
 
 {% hint style="warning" %}
-Observação: Todos os arquivos que irão ser compilados devem estar no mesmo diretório e devem possuir a extensão .pop
+Observação: todos os arquivos a serem compilados devem estar no mesmo diretório e usar a extensão `.pop`.
 {% endhint %}
 

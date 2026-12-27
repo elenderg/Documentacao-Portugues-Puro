@@ -329,80 +329,9 @@ Exemplo:
 
 ALERTA: Não foi possível localizar uma rotina compatível com a chamada especificada.
 
-### Inferência de tipos em parâmetros
+### Relação entre inferência e resolução de rotinas
 
-Durante a análise dos cabeçalhos, o compilador identifica automaticamente o tipo de cada parâmetro.
-
-Considere:
-
-Rotina para que se adicione um número para um segundo número:
-
-O compilador identifica:
-
-Primeiro parâmetro:
-
-nome: número\
-tipo: número
-
-Segundo parâmetro:
-
-nome: segundo número\
-tipo: número
-
-Embora os nomes sejam diferentes, ambos possuem o mesmo tipo.
-
-### Nomes descritivos
-
-Qualquer palavra adicional pode ser utilizada para tornar um parâmetro mais descritivo.
-
-Exemplos:
-
-uma string\
-uma nova string\
-uma string temporária\
-uma string de saída
-
-um número\
-um segundo número\
-um número máximo\
-um número de tentativas
-
-O compilador procura identificar qual parte da expressão corresponde a um tipo conhecido.
-
-Assim:
-
-uma string temporária
-
-gera:
-
-nome: string temporária\
-tipo: string
-
-e
-
-um número máximo
-
-gera:
-
-nome: número máximo\
-tipo: número
-
-### Cabeçalhos alternativos
-
-Uma rotina pode possuir múltiplas formas de invocação.
-
-Exemplo:
-
-Rotina para que se adicione um número para uma contagem;
-
-Rotina para que se incremente um número por uma contagem;
-
-Rotina para que se acrescente um número em uma contagem:\
-\[...]
-
-Todas as assinaturas acima apontam para a mesma implementação.
-
-Durante a resolução, todas são consideradas candidatas válidas.
+A inferência dos tipos e nomes dos parâmetros descrita acima fornece os dados usados na resolução de rotinas. As regras para identificar parâmetros e declarar cabeçalhos alternativos estão detalhadas em [Assinaturas de rotinas](assinaturas-de-rotinas.md).
 
 ### Filosofia
 

@@ -115,4 +115,4 @@ Exemplo:
 
 `Escreva "Erro #"`` `<mark style="color:blue;">`junto com`</mark>` ``o número do erro`` `<mark style="color:blue;">`seguido de`</mark>` ``"." no console.`
 
-##
+Para percorrer ou analisar trechos de uma string, consulte [Subtextos](subtextos.md) e [Percorredores](percorredores.md).

@@ -1,55 +1,16 @@
 # Tipos de dados
 
-Português Puro possui apenas 2 tipos de dados primitivos. São eles:&#x20;
+Português Puro possui dois tipos de dados primitivos: **byte** e **estrutura**. Os demais tipos são derivados desses tipos ou compostos a partir deles.
 
-* byte
-* estrutura
+Consulte os capítulos a seguir para conhecer cada família de tipos:
 
-Todos os demais tipos são tipos derivados, por exemplo:
+* [Valores numéricos](valores-numericos.md), incluindo bytes, números, frações, ponteiros e valores booleanos.
+* [Strings e caracteres](strings-e-caracteres/README.md), incluindo os tipos usados para texto e seus percorrimentos.
+* [Estruturas e uniões](estruturas-e-unioes-de-dados/README.md), para agrupar campos e representar dados sobrepostos.
+* [Listas duplamente vinculadas](listas-duplamente-vinculadas.md), para armazenar coleções dinâmicas.
+* [Conversão de tipos](conversao-de-tipos.md), para converter valores entre tipos.
 
-```
-Um ponteiro é uma estrutura com 4 bytes. 
-
-Uma word é uma estrutura com
-  Um byte denominado byte inicial [high byte] e
-  Um byte denominado byte final [low byte].
-
-Uma word de ordem inferior é uma word.
-Uma word de ordem superior é uma word.
-
-Um número é uma estrutura com
-  Um byte denominado primeiro byte,
-  Um byte denominado segundo byte,
-  Um byte denominado terceiro byte,
-  Um byte denominado quarto byte, \ 4 bytes = 32 bits
-  Uma word de ordem inferior sob o primeiro byte,
-  Uma word de ordem superior sob o terceiro byte. 
-  
-Um caractere é um byte.
-Um caractere inicial é um ponteiro para um byte.
-Um caractere final é um ponteiro para um byte.
-Um endereço de byte é um ponteiro para um byte.
-
-Uma string é uma estrutura com
-  Um caractere inicial e
-  Um caractere final.
-
-Uma lista é um ponteiro para uma lista estruturada.
-
-Uma lista estrutura é uma lista estruturada.
-
-Uma lista estruturada é uma estrutura com
-  Uma lista denominada lista posterior e
-  Uma lista denominada lista anterior.
-
-Umas listas são uma estrutura com
-  Uma lista denominada lista inicial e
-  Uma lista denominada lista final.
-
-Uma fração é uma estrutura com
-  Um número denominado numerador e
-  Um número denominado denominador.
-```
+Para decidir quando vale a pena criar um tipo derivado, consulte [Quando criar um novo tipo](../quando-criar-um-novo-tipo.md).
 
 
 

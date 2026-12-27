@@ -1,9 +1,8 @@
 # Declaração e inicialização de variáveis
 
-O escopo se refere à visibilidade de uma variável, ou seja, onde uma variável pode ser usada dentro de um programa. Existem dois principais escopos em Português Puro:
+Variáveis globais são declaradas fora das rotinas; variáveis locais são declaradas dentro delas. Para conhecer as regras de visibilidade, ocultação e resolução de nomes, consulte [Escopo e ocultação de nomes](escopo-e-ocultacao-de-nomes.md).
 
-* **Escopo Global:** As variáveis declaradas fora de qualquer rotina ou função têm escopo global. Elas são visíveis em todo o programa, ou seja, podem ser acessadas de qualquer lugar.
-* **Escopo Local:** As variáveis declaradas dentro de uma rotina ou função têm escopo local. Elas só são visíveis dentro dessa rotina ou função.
+O compilador também pode inferir o tipo a partir do nome da variável. Veja [Inferência automática de tipos](inferencia-automatica-de-tipos.md) e [Variáveis locais não nomeadas](variaveis-locais-nao-nomeadas.md).
 
 ## Declaração de Variáveis Globais
 
