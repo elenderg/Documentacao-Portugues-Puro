@@ -1,13 +1,12 @@
 ---
 description: >-
   O Português Puro foi projetado para permitir que o código seja escrito de
-  forma natural, respeitando as regras da língua portuguesa. Por esse motivo, o
-  compilador reconhece diversas variações gramatic
+  forma natural, respeitando as regras da língua portuguesa.
 ---
 
 # Usando o singular e o plural corretamente
 
-### Concordância gramatical
+## Concordância gramatical
 
 Na maioria dos casos, diferenças entre singular e plural existem apenas para permitir que o código seja escrito de forma mais natural.
 
@@ -63,7 +62,7 @@ Da mesma forma:
 
 O programador não precisa informar o plural manualmente.
 
-### Listas utilizam o plural do tipo
+### Listas também utilizam o plural do tipo
 
 Quando um tipo é definido como uma lista, seu plural passa a ter significado semântico dentro da linguagem.
 
@@ -83,7 +82,7 @@ A agenda telefônica é uns contatos.
 ```
 {% endcode %}
 
-Neste exemplo, a palavra "contatos" não é apenas uma forma gramatical. Ela identifica o conjunto de elementos da lista.
+Neste exemplo, a palavra "contatos" não é apenas uma concordância gramatical de número. Ela identifica que o tipo contém um conjunto de elementos da lista.
 
 Por esse motivo, o plural correto do tipo deve ser utilizado.
 
@@ -105,7 +104,7 @@ Uma aba é uma lista com
 
 `As abas são umas abas.`
 
-Embora a frase pareça redundante, ela está apenas declarando uma variável global chamada "abas", cujo tipo é "aba".
+Embora a frase pareça redundante, ela está apenas declarando uma variável global chamada "abas", cujo tipo base também é "abas".
 
 ### Campos implícitos das listas
 
