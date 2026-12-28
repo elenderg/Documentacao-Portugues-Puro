@@ -73,3 +73,6 @@ Rotina para que se teste as propriedades dos subtextos:
   \ Também escreve "João"
 ```
 {% endcode %}
+
+Embora um subtexto possa ser atribuído para outro subtexto, esse tipo de operação deve ser feito com cautela. Mais de um subtexto pode ser lançado sobre a mesma string. É possível ter subtextos vazios.&#x20;
+

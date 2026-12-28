@@ -2,15 +2,15 @@
 
 Um "percorredor" é uma estrutura usada para analisar strings (fazer o parsing) . Para entendê-lo, você deve estar familiarizado com o conceito "[strings](./#strings)" e "[subtextos](subtextos.md)".
 
-Parsing é o ato de percorrer um bloco de texto, um pedaço de cada vez, onde um pedaço pode ser tão pequeno quanto uma letra ou tão grande quanto o bloco inteiro.&#x20;
+Parsing é o ato de percorrer um bloco de texto, um pedaço de cada vez, onde um pedaço pode ser tão pequeno quanto uma letra ou tão grande quanto o bloco inteiro.
 
-Vamos usar a string abaixo como nosso bloco de texto de exemplo:&#x20;
+Vamos usar a string abaixo como nosso bloco de texto de exemplo:
 
-**"The quick brown fox jumps over the lazy dog"**&#x20;
+**"The quick brown fox jumps over the lazy dog"**
 
-Digamos que queremos extrair cada uma das palavras individuais da string acima.&#x20;
+Digamos que queremos extrair cada uma das palavras individuais da string acima.
 
-As ferramentas que usaremos serão&#x20;
+As ferramentas que usaremos serão
 
 1. o subtexto, e
 2. o percorredor
@@ -28,7 +28,7 @@ Um segmento inicial é um subtexto.
 Um segmento final é um subtexto.
 ```
 
-Quando você "lançar" um subtexto na string acima, o compilador irá definir o caractere inicial do subtexto como **"T"** (da palavra **The**) e o caractere inicial como **"g"** (da palavra **dog**).
+Quando você "lançar" um subtexto na string acima, o compilador irá definir o caractere inicial do subtexto como **"T"** (da palavra **The**) e o caractere final como **"g"** (da palavra **dog**).
 
 Ao usar o comando:
 
@@ -78,6 +78,6 @@ Importante:
 
 Subtextos contém ponteiros para os caracteres então precisamos usar a seguinte sintaxe para obter o valor do dado em si:
 
-`O`` `_`conteúdo`_` ``deste`` `_`caractere inicial`_` ``deste`` `_`segmento inicial`_` ``deste`` `_`percorredor`_`.`
+` O`` `` `_`conteúdo`_` ``deste`` `_`caractere inicial`_` ``deste`` `_`segmento inicial`_` ``deste`` `_`percorredor`_`.`
 
 É um tanto quanto prolixo, mas não há outra forma.
