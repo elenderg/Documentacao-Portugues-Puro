@@ -6,18 +6,36 @@ description: >-
 
 # Conversão de tipos
 
-Em Português Puro, a conversão de dados é feita de forma explícita. Exemplo:
+A linguagem permite trabalhar com valores de tipos diferentes por meio de conversões e reinterpretações. Em Português Puro, a conversão de dados é feita de forma explícita. Exemplo:
 
 ```
 Converta o número para uma string denominada valor.
 Converta a string para um número denominado quantidade.
 ```
 
-Apesar disso é possível forçar o compilador a tratar um tipo de dado como sendo outro tipo. Para fazer isto é necessário utilizar a expressão <mark style="color:purple;">**tal como**</mark> ou <mark style="color:purple;">**tal qual**</mark>. Exemplos:
+#### **Conversões, reinterpretações e acesso à representação interna**
+
+Uma conversão transforma um valor de determinado tipo em um valor de outro tipo. As conversões são realizadas explicitamente pelo programador, geralmente por meio de rotinas da biblioteca padrão.
+
+O programador também pode implementar suas próprias rotinas de conversão. Não há uma lista fechada de conversões permitidas pela linguagem.
+
+O comportamento de cada conversão depende de sua implementação. Quando o valor de origem não pode ser representado integralmente no tipo de destino, pode ocorrer overflow. Em geral, o resultado é obtido por truncamento, mas esse comportamento depende da rotina utilizada. Como a biblioteca padrão pode ser modificada pelo programador, também é possível alterar ou substituir essas implementações.
+
+#### **Reinterpretações**
+
+A reinterpretação permite considerar o valor armazenado em uma variável como pertencente a outro tipo, sem realizar uma conversão propriamente dita.
+
+As operações `tal como` e `tal qual` são equivalentes e permitem essa reinterpretação.
+
+Diferentemente de uma conversão, a reinterpretação não modifica o valor original, não produz uma cópia e não cria uma referência. O compilador simplesmente ignora a verificação de compatibilidade entre os tipos e passa a interpretar o conteúdo armazenado na variável como se fosse do tipo especificado.
+
+Em princípio, qualquer combinação de tipos pode ser utilizada. Entretanto, reinterpretar um valor como um tipo cuja representação interna seja incompatível com os dados armazenados pode produzir resultados incongruentes com o esperado.
+
+**Exemplos:**
 
 {% code overflow="wrap" %}
 ```
-Atribua o byte à cifra binária tal como [se ele fosse] um byte.
+Atribua o byte à cifra binária tal como [se a cifra binária fosse] um byte.
 Converta a string tal qual uma cifra hexadecimal para um texto hexadecimal.
 Converta o ponteiro para uma string tal qual uma cifra hexadecimal.
 Converta o trecho tal como  uma cifra hexadecimal para um texto hexadecimal.
@@ -29,5 +47,7 @@ Redimensione a caixa arredondada tal como [se ela fosse] uma caixa usando a fra�
 ```
 {% endcode %}
 
-
+{% hint style="warning" %}
+**Atenção:** a reinterpretação não garante que os dados resultantes tenham significado válido para o tipo especificado. Cabe ao programador assegurar que a representação interna seja apropriada para a operação pretendida.
+{% endhint %}
 
