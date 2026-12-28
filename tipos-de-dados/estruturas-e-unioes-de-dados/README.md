@@ -1,8 +1,8 @@
-# Estruturas e Uniões de dados
+# Estruturas e uniões de dados
 
-Uma estrutura (também chamada de registro) é um [tipo](https://wiki.freepascal.org/Type) de dados altamente estruturado. Eles são amplamente usados  para agrupar itens relacionados.
+Uma estrutura (também chamada de registro) é um [tipo](https://wiki.freepascal.org/Type) de dados altamente estruturado. Eles são amplamente usados para agrupar itens relacionados.
 
-Em português Puro,  [estruturas](https://en.wikipedia.org/wiki/Record_\(computer_science\)) são [estruturas de dados](https://pt.wikipedia.org/wiki/Estrutura_de_dados) que permitem que você defina um novo [tipo de dados](https://pt.wikipedia.org/wiki/Tipo_de_dado) personalizado que contém um conjunto de campos (ou membros), onde cada campo pode ter um tipo de dado diferente. Essa é uma parte fundamental da linguagem, pois permite criar estruturas de dados complexas para representar informações de maneira organizada. Aqui estão alguns detalhes adicionais.
+Em português Puro, [estruturas](https://en.wikipedia.org/wiki/Record_\(computer_science\)) são [estruturas de dados](https://pt.wikipedia.org/wiki/Estrutura_de_dados) que permitem que você defina um novo [tipo de dados](https://pt.wikipedia.org/wiki/Tipo_de_dado) personalizado que contém um conjunto de campos (ou membros), onde cada campo pode ter um tipo de dado diferente. Essa é uma parte fundamental da linguagem, pois permite criar estruturas de dados complexas para representar informações de maneira organizada. Aqui estão alguns detalhes adicionais.
 
 Enquanto estruturas de dados simples como [vetores](https://wiki.freepascal.org/Array) or conjuntos consistem de elementos do mesmo tipo, uma estrutura pode consistir de elementos de diferentes tipos e pode ser muito complexo. Cada parte separada de uma estrutrua é chamada de _campo_.
 
@@ -22,13 +22,13 @@ Uma estrutura vazia ocupa **0 bits** na memória, mas você pode definir estrutu
 
 O tamanho da estrutura é, em via de regra, igual à soma do tamanho de seus campos.
 
-A estrutura acima contém 02 membros do tipo ponteiro: o **caractere inicial** e o **caractere final**. Perceba que os campos não foram nomeados. Este tipo de declaração só funcionará se estes tipos já estiverem declarados previamente (caso contrário o compilador emitiria uma mensagem de erro informando que o tipo de dado declarado não foi reconhecido).&#x20;
+A estrutura acima contém 02 membros do tipo ponteiro: o **caractere inicial** e o **caractere final**. Perceba que os campos não foram nomeados. Este tipo de declaração só funcionará se estes tipos já estiverem declarados previamente (caso contrário o compilador emitiria uma mensagem de erro informando que o tipo de dado declarado não foi reconhecido).
 
-É recomendado nomear os campos sempre que possível.&#x20;
+É recomendado nomear os campos sempre que possível.
 
 A sintaxe geral é para declaração de campos nomeados é:
 
-<mark style="color:red;">**`<artigo indefinido>`**</mark> <mark style="color:purple;">**`<tipo>`**</mark> <mark style="color:blue;">**`<denominado>`**</mark>**` `**<mark style="color:green;">**`<nome>`**</mark>**`<separador de campo>`**
+<mark style="color:red;">**`<artigo indefinido>`**</mark> <mark style="color:purple;">**`<tipo>`**</mark> <mark style="color:blue;">**`<denominado>`**</mark> <mark style="color:green;">**`<nome>`**</mark>**`<separador de campo>`**
 
 Onde \<separador de campo> pode corresponder a um "e", "," ou um ponto final no caso do último campo da estrutura.
 
@@ -39,8 +39,6 @@ Uma string é uma estrutura com
   Um ponteiro denominado caractere inicial e 
   Um ponteiro denominado caractere final.
 ```
-
-
 
 ```
 Um DEVMODE é uma estrutura com
@@ -109,3 +107,11 @@ Sendo que cada <mark style="color:blue;">`word`</mark> será armazenada da segui
 
 <figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
+Observações:
+
+* O tamanho de uma união de dados é determinado pelo maior campo.
+* Os campos sobrepostos não precisam possuir tamanhos compatíveis.
+* É possível utilizar mais de uma sobreposição na mesma estrutura.
+* A ordem de declaração influencia a disposição na memória.
+* Como a região de memória é comparilhada pelos membros, ambos os campos ficam "ativos" quando são inicializados. Ao escrever em um campo da união e ler o outro o que irá mudar será apenas como o tipo é interpretado, não seu valor na memória.
+* Não há diferenças entre estruturas declaradas pelo programador e estruturas utilizadas para interoperabilidade com APIs externas.
