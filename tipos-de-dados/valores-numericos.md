@@ -58,7 +58,7 @@ O intervalo de valores do tipo número começa no número -2147483648 chegando a
 
 ## Números fracionários
 
-Uma fração é um número seguido de uma barra e um número sem sinal.
+Uma fração é um número inteiro (com ou sem sinal) seguido de uma barra e um número inteiro sem sinal.
 
 Exemplos:
 
@@ -78,11 +78,11 @@ Uma fração é uma estrutura com
 
 ## Números mistos
 
-Um número misto é composto de um número inteiro e um '+' acompanhado de uma fração. Exemplos:
+Um número misto é composto de um número inteiro (com ou sem sinal) acompanhado de uma fração. Exemplos:
 
 `1+1/2`
 
-`-2+2/3`
+`-2-2/3`
 
 `3+3/4`
 
@@ -94,6 +94,20 @@ Um numeral misto é uma estrutura com
   Uma proporção e 
   Uma fração sob a proporção.
 ```
+
+{% hint style="info" %}
+O separador da parte inteira e da parte decial é, geralmente, o caractere de adição '+'.
+
+O hífen '-' também pode ser utilizado em seu lugar quando for apropriado.&#x20;
+
+é importante notar que esses caracteres não representam operações de adição ou subtração, servindo apenas para separar a parte inteira da parte fracionária. Assim os números mistos:
+
+**1-2/3** e **1+2/3** são considerados iguais pelo compilador.
+
+O mesmo vale para números mistos negativos, ou seja os números mistos:
+
+**-1-2/3** e -**1+2/3** são considerados iguais pelo compilador.
+{% endhint %}
 
 ## Valores Hexadecimais
 
