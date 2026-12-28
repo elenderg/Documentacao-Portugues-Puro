@@ -219,8 +219,21 @@ Todo o texto dentro de parênteses não será considerado como parâmetro.&#x20;
   * _Rotina para que se adicione um botão **para a** caixa de diálogo **usando** uma string:_
 
 {% hint style="info" %}
-Perceba nas rotinas logo acima que os artigos definidos **não** iniciam um parâmetro.
+Perceba que nos cabeçalhos das rotinas, os artigos definidos **não** iniciam um parâmetro, nem fazem referência a uma variável existente.
 {% endhint %}
+
+## Palavras reservadas
+
+Em cabeçalhos de rotinas, algumas palavras não podem aparecer\*. São elas:
+
+* **Operadores aritméticos:** _mais, menos, vezes¹, dividido_
+* **Operadores de concatenação:** _junto com, seguido de_
+
+_\* com exceção de texto entre qualificadores_
+
+_¹ O operador 'vezes' é permitido quando usado como substantivo. Por exemplo:_ `Umas vezes são um número.`&#x20;
+
+
 
 ## Passagem de parâmetros
 
