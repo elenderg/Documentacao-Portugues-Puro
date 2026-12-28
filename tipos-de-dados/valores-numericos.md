@@ -111,9 +111,34 @@ Exemplos:
 
 ## Ponteiros
 
+Um ponteiro é uma variável cujo valor representa um endereço de memória.
+
 Um ponteiro é uma estrutura com 4 bytes, funcionando de forma similar a um número, no sentido que é possível efetuar operações aritméticas comuns (soma, subtração, etc).
 
-Os endereços de memória são armazenados em ponteiros de 32 bits, de trás para frente (formato "[big-endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))"). Eles têm o mesmo intervalo dos números, porém todos os valores negativos não estão disponíveis para manipulação direta pois são usados pelo Windows. _O endereço_ 0 _é inválido e é denominado <mark style="color:blue;">nulo</mark> ou <mark style="color:blue;">inexistente</mark>_. **Você pode "anular" um ponteiro para torná-lo nulo.**
+O intervalo de endereços que pode ser representado por um ponteiro depende da arquitetura e da implementação utilizadas. Portanto, não se deve confundir o intervalo de valores representáveis com o conjunto de endereços efetivamente disponíveis ou válidos para acesso.
+
+Os endereços de memória são atualmente armazenados em ponteiros de 32 bits, de trás para frente (formato "[big-endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))").&#x20;
+
+{% hint style="warning" %}
+Um ponteiro pode representar um endereço de memória, mas isso não significa que o endereço corresponda necessariamente a uma região acessível ou que contenha dados válidos. O programador deve garantir que os ponteiros utilizados apontem para regiões de memória apropriadas e que essas regiões permaneçam válidas durante sua utilização. Embora os ponteiros teoricamente possuam o mesmo intervalo dos números, os valores negativos não estão disponíveis para manipulação direta.&#x20;
+{% endhint %}
+
+{% hint style="info" %}
+_O endereço_ 0 _é inválido e é denominado <mark style="color:blue;">nulo</mark> ou <mark style="color:blue;">inexistente</mark>_.&#x20;
+{% endhint %}
+
+Você pode usar a instrução "Anule" para tornar uma variável do tipo ponteiro nula.
+
+Exemplo:
+
+{% code overflow="wrap" %}
+```
+O ponteiro de exemplo é um ponteiro para um byte.
+
+Para que se exemplifique:
+  Anule o ponteiro de exemplo.
+```
+{% endcode %}
 
 ## Valores booleanos
 
