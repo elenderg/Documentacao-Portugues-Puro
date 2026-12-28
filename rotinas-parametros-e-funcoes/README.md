@@ -32,7 +32,7 @@ Exemplos:
 **Preposições e conjunções:** usando
 
 {% hint style="info" %}
-As preposições e conjunções embora não façam parte do nome da rotina, devem ser invocadas de forma similar ao declarado no cabeçalho da rotina.
+As preposições e conjunções embora não façam parte do nome da rotina, devem ser invocadas dâ forma declarado no cabeçalho da rotina, ou usando seus respectivos sinônimos.
 {% endhint %}
 
 A 1ª rotina acima pode ser chamada de forma similar ao exemplo abaixo:
@@ -222,5 +222,13 @@ Todo o texto dentro de parênteses não será considerado como parâmetro.&#x20;
 Perceba nas rotinas logo acima que os artigos definidos **não** iniciam um parâmetro.
 {% endhint %}
 
-##
+## Passagem de parâmetros
 
+| **Assunto**                                      | **Informação**                                                                                                                                                          |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Parâmetros de rotinas internas                   | Todos são passados por referência, inclusive números, bytes e estruturas.                                                                                               |
+| Modificação de parâmetros                        | Uma rotina pode modificar diretamente os parâmetros recebidos.                                                                                                          |
+| Funções booleanas                                | Seguem a mesma regra de passagem de parâmetros das demais rotinas.                                                                                                      |
+| Passagem de argumentos para bibliotecas externas | Tipos simples são passados por valor; tipos complexos, por referência.                                                                                                  |
+| Expressões como argumentos                       | São calculadas e armazenadas em variáveis temporárias, sem modificar as variáveis originais, salvo quando o próprio statement determinar explicitamente uma atribuição. |
+| Palavras reservadas                              | Incluem keywords, verbos, preposições, artigos, conjunções e outros termos.                                                                                             |

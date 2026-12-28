@@ -25,11 +25,7 @@ O comportamento de cada conversão depende de sua implementação. Quando o valo
 
 A reinterpretação permite considerar o valor armazenado em uma variável como pertencente a outro tipo, sem realizar uma conversão propriamente dita.
 
-As operações `tal como` e `tal qual` são equivalentes e permitem essa reinterpretação.
-
-Diferentemente de uma conversão, a reinterpretação não modifica o valor original, não produz uma cópia e não cria uma referência. O compilador simplesmente ignora a verificação de compatibilidade entre os tipos e passa a interpretar o conteúdo armazenado na variável como se fosse do tipo especificado.
-
-Em princípio, qualquer combinação de tipos pode ser utilizada. Entretanto, reinterpretar um valor como um tipo cuja representação interna seja incompatível com os dados armazenados pode produzir resultados incongruentes com o esperado.
+As operações `tal como` e `tal qual` permitem realizar essa reinterpretação. Elas são inteiramente equivalentes entre si.
 
 **Exemplos:**
 
@@ -46,6 +42,10 @@ Inicie a folha tal como [se ela fosse] uma folha no modo retrato.
 Redimensione a caixa arredondada tal como [se ela fosse] uma caixa usando a fração.
 ```
 {% endcode %}
+
+Diferentemente de uma conversão, a reinterpretação não modifica o valor original, não produz uma cópia e não cria uma referência. O compilador simplesmente ignora a verificação de compatibilidade entre os tipos e passa a interpretar o conteúdo armazenado na variável como se fosse do tipo especificado.
+
+Em princípio, qualquer combinação de tipos pode ser utilizada. Entretanto, reinterpretar um valor como um tipo cuja representação interna seja incompatível com os dados armazenados pode produzir resultados incongruentes com o esperado.
 
 {% hint style="warning" %}
 **Atenção:** a reinterpretação não garante que os dados resultantes tenham significado válido para o tipo especificado. Cabe ao programador assegurar que a representação interna seja apropriada para a operação pretendida.
