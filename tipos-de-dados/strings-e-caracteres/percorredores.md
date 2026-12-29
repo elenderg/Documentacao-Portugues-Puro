@@ -8,7 +8,7 @@ Vamos usar a string abaixo como nosso bloco de texto de exemplo:
 
 **"The quick brown fox jumps over the lazy dog"**
 
-Digamos que queremos extrair cada uma das palavras individuais da string acima.
+Digamos que queremos avançar o percorredor cada uma das palavras individuais da string acima.
 
 As ferramentas que usaremos serão
 
@@ -31,14 +31,17 @@ Vamos tomar o código abaixo como exemplo:
 ```
 A string de exemplo é uma string igual a "The quick brown fox jumps over the lazy dog".
 
-Rotina para que faça algo:
-  Lance um subtexto na string de exemplo.
+Rotina para que percorra o subtexto de exemplo:
+  Lance um subtexto sobre a string de exemplo.
   Lance um percorredor sobre o subtexto.
   Itere.
-    Se o segmento final deste percorredor estiver em branco, pare.
-    Escreva o segmento inicial deste subtexto para StdOut.
-    Mova o percorredor para a próxima palavra no subtexto.
-  Reitere.    
+    Se o segmento final deste percorredor estiver em branco, 
+      Escreva "Terminou." junto com o texto CRLF para StdOut;
+      Pare.
+    Escreva o segmento inicial deste percorredor  junto com o texto CRLF para StdOut.
+    Escreva o segmento final deste percorredor  junto com o texto CRLF para StdOut.
+    Avance o percorredor até encontrar o próximo espaço.
+  Reitere.
 ```
 {% endcode %}
 
@@ -73,6 +76,31 @@ Se repetirmos o comando, os membros do percorredor ficarão assim:
 * segmento final = "**brown fox jumps over the lazy dog"**
 
 Perceba que o "**The"** foi "removido" do segmento inicial.
+
+O Output do código será este:
+
+{% code overflow="wrap" %}
+```
+The quick brown fox jumps over the lazy dog.
+The
+quick brown fox jumps over the lazy dog.
+The quick
+brown fox jumps over the lazy dog.
+The quick brown
+fox jumps over the lazy dog.
+The quick brown fox
+jumps over the lazy dog.
+The quick brown fox jumps
+over the lazy dog.
+The quick brown fox jumps over
+the lazy dog.
+The quick brown fox jumps over the
+lazy dog.
+The quick brown fox jumps over the lazy
+dog.
+Terminou.
+```
+{% endcode %}
 
 Outra rotina útil que serve para percorrer uma string caractere a caractere é:
 
