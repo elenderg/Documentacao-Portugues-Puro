@@ -239,9 +239,9 @@ _¹ O operador 'vezes' é permitido quando usado como substantivo. Por exemplo:_
 
 | **Assunto**                                      | **Informação**                                                                                                                                                          |
 | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Parâmetros de rotinas internas                   | Todos são passados por referência, inclusive números, bytes e estruturas.                                                                                               |
-| Modificação de parâmetros                        | Uma rotina pode modificar diretamente os parâmetros recebidos.                                                                                                          |
+| Parâmetros de rotinas internas                   | Todos são passados por referência, desde tipos simples a tipos complexos, inclusive números, bytes, estruturas e listas.                                                |
+| Modificação de parâmetros                        | Uma rotina pode modificar diretamente os parâmetros que ela recebe.                                                                                                     |
 | Funções booleanas                                | Seguem a mesma regra de passagem de parâmetros das demais rotinas.                                                                                                      |
-| Passagem de argumentos para bibliotecas externas | Tipos simples são passados por valor; tipos complexos, por referência.                                                                                                  |
+| Passagem de argumentos para bibliotecas externas | Tipos simples são passados por valor; tipos complexos (como strings, estruturas, etc), são passados por referência.                                                     |
 | Expressões como argumentos                       | São calculadas e armazenadas em variáveis temporárias, sem modificar as variáveis originais, salvo quando o próprio statement determinar explicitamente uma atribuição. |
 | Palavras reservadas                              | Incluem keywords, verbos, preposições, artigos, conjunções e outros termos.                                                                                             |

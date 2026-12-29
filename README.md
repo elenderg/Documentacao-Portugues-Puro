@@ -8,7 +8,7 @@ description: >-
 
 ### O que você já deveria saber antes de seguir em frente? <a href="#o_que_voce_realmente_ja_deveria_saber" id="o_que_voce_realmente_ja_deveria_saber"></a>
 
-Embora o público alvo da linguagem sejam programadores inciantes, este guia recomenda que você possua alguma experiência prévia em linguagens como C ou Pascal. Você poderá utilizar a linguagem de forma mais plena se tiver algum grau de conhecimento dos seguintes tópicos:
+Embora o público alvo da linguagem sejam programadores inciantes, este guia recomenda que você possua alguma experiência prévia em linguagens como C ou Pascal, especialmente se você deseja contribuir com o desenvolvimetno da linguagem ou do compilador. Nesse sentido, você poderá utilizar a linguagem de forma mais plena se tiver algum grau de conhecimento dos seguintes tópicos:
 
 1. **Estruturas de Dados:** Conhecimento de estruturas de dados comuns, como arrays, listas, pilhas, filas, árvores, grafos, etc.
 2. **Complexidade de Algoritmos:** Compreensão e análise de complexidade (tempo e espaço) dos algoritmos.
@@ -23,9 +23,9 @@ Embora o público alvo da linguagem sejam programadores inciantes, este guia rec
 
 Português Puro é uma linguagem de programação de alto nível, que permite criar programas com maior nível de abstração.
 
-O [sistema de tipos](tipos-de-dados/) inclui números, texto, estruturas e coleções. A [biblioteca padrão](biblioteca-padrao.md) oferece rotinas para trabalhar com esses tipos e com recursos do sistema.
+Embora a linguagem possua apenas 2 tipos primitivos, o [conjunto de tipos](tipos-de-dados/) da [biblioteca padrão](biblioteca-padrao.md) inclui tipos numéricos, boolianos, textuais, tipos estruturados e listas duplamente encadeadas. A [biblioteca padrão](biblioteca-padrao.md) oferece rotinas para trabalhar com esses tipos e com recursos do sistema.
 
-O núcleo da linguagem também inclui operadores, estruturas de controle e declarações. O compilador e a biblioteca padrão podem ser expandidos para diferentes finalidades.
+O núcleo da linguagem também inclui operadores aritméticos, unários e de concatenação, estruturas de controle e declarações. O compilador e a biblioteca padrão podem ser livremente expandidos para diferentes finalidades.
 
 ## Começando a programar com Português Puro
 
@@ -41,20 +41,22 @@ Aqui está uma breve introdução sobre como dar seus primeiros passos com o Por
 O ambiente de desenvolvimento integrado pode variar dependendo da escolha do IDE, mas todos eles oferecem recursos semelhantes para escrever, compilar e executar o código.
 
 {% hint style="info" %}
-Uma ferramenta útil para explorar as capacidades do Português Puro é o [Ambiente de Desenvolvimento Integrado](https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado) (ADI) [PAL-1000](https://github.com/elenderg/PAL-1000), que permite escrever, compilar e executar programas na linguagem. Seu código-fonte foi escrito inteiramente em Português Puro para demonstrar as capacidades da linguagem como uma [_prova de conceito_](https://pt.wikipedia.org/wiki/Prova_de_conceito).
+Uma ferramenta interessante para explorar as capacidades do Português Puro é o [Ambiente de Desenvolvimento Integrado](https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado) (ADI) [PAL-1000](https://github.com/elenderg/PAL-1000), que permite escrever, compilar e executar programas na linguagem. Seu código-fonte foi escrito inteiramente em Português Puro para demonstrar as capacidades da linguagem como uma [_prova de conceito_](https://pt.wikipedia.org/wiki/Prova_de_conceito). Embora tenha recursos limitados comparados com IDEs modernas, sua abordagem minimalista e iconoclasta mostra que nem tudo precisa ser tão complicado quanto parece.
 {% endhint %}
 
-Para compilar um programa, basta invocar o compilador através da linha de comando, informando o PATH do projeto a ser compilado.
+## Compilando seu primeiro programa
+
+Para compilar um programa escrito em Português Puro, basta invocar o compilador através da linha de comando, informando o PATH do projeto a ser compilado.
 
 \
 Exemplo:
 
-`C:\compilador.exe D:\nome do projeto\`
+`C:\compilador.exe D:\caminho do projeto\`
 
 {% hint style="warning" %}
-Observação: todos os arquivos a serem compilados devem estar no mesmo diretório e usar a extensão `.pop`. O caminho do projeto pode conter espaços. O nome do executável não deve conter espaços.
+Observação: todos os arquivos a serem compilados devem estar no mesmo diretório e usar a extensão `.pop`. O caminho do projeto pode conter espaços, porém por questões de compatibilidade o nome do executável do compilador não deve conter espaços.
 
-O executável resultante é criado diretamente na pasta raiz do projeto. O nome do executável gerado é o mesmo do nome da pasta. O compilador não aceita caminhos relativos. Para executar o programa gerado, basta abrí-lo diretamente pela linha de comando (caso o tipo do programa seja "console" ou clciando duas vezes, no caso de programas com inteface gráfica visual)
+O executável resultante da compilação do projeto será criado diretamente na pasta raiz do projeto. O nome do executável gerado é o mesmo do nome da pasta. O compilador não aceita caminhos relativos como argumento. Para executar o programa gerado, basta abrí-lo diretamente pela linha de comando (caso o tipo do programa seja "console" ou clciando duas vezes, no caso de programas com inteface gráfica visual)
 {% endhint %}
 
 ## Como obter o compilador?
