@@ -34,7 +34,11 @@ A string de exemplo é uma string igual a "The quick brown fox jumps over the la
 Rotina para que faça algo:
   Lance um subtexto na string de exemplo.
   Lance um percorredor sobre o subtexto.
-  Mova o percorredor para a próxima palavra no subtexto.
+  Itere.
+    Se o segmento final deste percorredor estiver em branco, pare.
+    Escreva o segmento inicial deste subtexto para StdOut.
+    Mova o percorredor para a próxima palavra no subtexto.
+  Reitere.    
 ```
 {% endcode %}
 
