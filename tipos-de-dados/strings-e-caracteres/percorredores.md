@@ -128,7 +128,7 @@ Ao usar a rotina "avance um percorredor", nosso percorredor ficará assim:
 
 Importante:
 
-Subtextos contém ponteiros para os caracteres então precisamos usar a seguinte sintaxe para obter o valor do dado em si:
+Subtextos contém ponteiros para os caracteres então precisamos usar a seguinte sintaxe para obter o conteúdo textual do caractere em si:
 
 `O`` `**`conteúdo`**` ``deste`` `**`caractere inicial`**` ``deste`` `**`segmento inicial`**` ``deste`` `**`percorredor`**`.`
 
