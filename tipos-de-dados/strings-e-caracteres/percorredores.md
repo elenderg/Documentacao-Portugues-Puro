@@ -45,7 +45,7 @@ Rotina para que percorra o subtexto de exemplo:
 ```
 {% endcode %}
 
-Na instrução `Lance um subtexto na string de exemplo.`, o compilador irá definir o caractere inicial do subtexto como **"T"** (da palavra **The**) e o caractere final como **"g"** (da palavra **dog**).
+Na instrução `Lance um subtexto sobre a string de exemplo.`, o compilador irá definir o caractere inicial do subtexto como **"T"** (da palavra **The**) e o caractere final como **"g"** (da palavra **dog**).
 
 Ao usar o comando:
 
@@ -60,7 +60,7 @@ Os membros do percorredor ficarão assim:
 A partir daí podemos invocar a rotina
 
 ```
-Mova o percorredor para a próxima palavra no subtexto.
+Avance o percorredor até encontrar o próximo espaço.
 ```
 
 Neste momento, os membros do percorredor ficarão assim:
