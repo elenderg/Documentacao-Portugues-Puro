@@ -46,3 +46,25 @@ tabela com exemplos de redução:
 | décima primeira string | string            |
 | primeiro byte          | byte              |
 | último caractere       | caractere         |
+
+Observações: A busca também funciona com termos pluralizados. Exemplo:
+
+{% code overflow="wrap" lineNumbers="true" %}
+```
+Um vértice é uma lista com
+  Uma coordenada denominada ordenada X,
+  Uma coordenada denominada ordenada Y,
+  Uma localização sob a ordenada X.
+
+Rotina para que se copie uns vértices para uns segundo vértices:
+  Destrua os segundo vértices.
+  Itere.
+    Obtenha um vértice desde o vértices.
+    Se o vértice for inexistente, retorne.
+    Copie o vértice para um segundo vértice.
+    Acrescente o segundo vértice para o segundo vértices.
+  Reitere.
+```
+{% endcode %}
+
+Observação: O compilador faz distinção de gênero de tipos. Então "casa" é diferente de "caso", portanto não serão reconhecidos como sendo parte do mesmo tipo.
