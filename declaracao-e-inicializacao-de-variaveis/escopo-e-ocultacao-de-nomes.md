@@ -46,7 +46,15 @@ Ao encontrar um identificador, o compilador procura por uma definição na segui
 
 A primeira correspondência encontrada será utilizada.
 
+A resolução ocorre depois da inferência automática de tipos.
+
 Como parâmetros e variáveis locais compartilham o mesmo espaço de nomes, nunca existirão simultaneamente dois identificadores com o mesmo nome nesses dois níveis.
+
+Devido as particularidades da sintaxe da linguagem, um identificador jamais pode representar tanto um tipo quanto uma rotina, por exemplo.
+
+{% hint style="info" %}
+Os nomes de tipos, variáveis e rotinas não são sensíveis a maiúsculas e minúsculas.
+{% endhint %}
 
 #### Recomendações
 
