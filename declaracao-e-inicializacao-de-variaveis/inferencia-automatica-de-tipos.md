@@ -35,7 +35,7 @@ Uma estrutura de strings é uma estrutura com
 ```
 {% endcode %}
 
-Ao se deparar com o campo "décima primeira string", o compilador irá primeiramente tentar encontrar um tipo com este nome exato. Caso o compilador não o encontre, o nome do tipo sofrerá uma redução recursiva, eliminando o termo mais à esquerda, assim: "décima primeira string" -> "primeira string". Caso o  não o encontre o nome "primeira string", uma nova redução será efetuada. Portanto a cadeia de redução de nomes será "décima primeira string" -> "primeira string" -> "string".
+Ao se deparar com o campo "décima primeira string", o compilador irá primeiramente tentar encontrar um tipo com este nome exato. Caso o compilador não o encontre, o nome do tipo sofrerá uma redução recursiva, eliminando o termo mais à esquerda, assim: "décima primeira string" -> "primeira string". Caso o  não o encontre o nome "primeira string", uma nova redução será efetuada. Portanto a cadeia de redução de nomes será "décima primeira string" -> "primeira string" -> "string". Perceba que a redução é sempre feita por palavras completas.
 
 tabela com exemplos de redução:
 
