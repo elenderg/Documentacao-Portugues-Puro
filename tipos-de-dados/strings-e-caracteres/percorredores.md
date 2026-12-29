@@ -19,16 +19,26 @@ As ferramentas que usaremos serão
 
 ```
 Um percorredor é uma estrutura com 
-  Uma cópia da string original,
-  Um segmento final e
-  Um segmento inicial.
+  Um subtexto denominado a cópia da string original,
+  Um subtexto denominado segmento final e
+  Um subtexto denominado segmento inicial.
 
-Uma cópia da string original é um subtexto. 
-Um segmento inicial é um subtexto. 
-Um segmento final é um subtexto.
 ```
 
-Quando você "lançar" um subtexto na string acima, o compilador irá definir o caractere inicial do subtexto como **"T"** (da palavra **The**) e o caractere final como **"g"** (da palavra **dog**).
+Vamos tomar o código abaixo como exemplo:
+
+{% code overflow="wrap" %}
+```
+A string de exemplo é uma string igual a "The quick brown fox jumps over the lazy dog".
+
+Rotina para que faça algo:
+  Lance um subtexto na string de exemplo.
+  Lance um percorredor sobre o subtexto.
+  Mova o percorredor para a próxima palavra no subtexto.
+```
+{% endcode %}
+
+Na instrução `Lance um subtexto na string de exemplo.`, o compilador irá definir o caractere inicial do subtexto como **"T"** (da palavra **The**) e o caractere final como **"g"** (da palavra **dog**).
 
 Ao usar o comando:
 
@@ -42,7 +52,9 @@ Os membros do percorredor ficarão assim:
 
 A partir daí podemos invocar a rotina
 
-`Mova o percorredor (strings com aspas).`
+```
+Mova o percorredor para a próxima palavra no subtexto.
+```
 
 Neste momento, os membros do percorredor ficarão assim:
 
@@ -62,7 +74,7 @@ Outra rotina útil que serve para percorrer uma string caractere a caractere é:
 
 `Avance o percorredor.`
 
-Digamos que o nosso percorredor esteja assim:
+Digamos que o nosso percorredor esteja de volta no estado inicial, assim:
 
 * cópia da string original = "**The quick brown fox jumps over the lazy dog"**
 * segmento inicial = ""
@@ -78,6 +90,6 @@ Importante:
 
 Subtextos contém ponteiros para os caracteres então precisamos usar a seguinte sintaxe para obter o valor do dado em si:
 
-` O`` `` `_`conteúdo`_` ``deste`` `_`caractere inicial`_` ``deste`` `_`segmento inicial`_` ``deste`` `_`percorredor`_`.`
+`O`` `**`conteúdo`**` ``deste`` `**`caractere inicial`**` ``deste`` `**`segmento inicial`**` ``deste`` `**`percorredor`**`.`
 
 É um tanto quanto prolixo, mas não há outra forma.

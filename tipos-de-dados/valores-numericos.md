@@ -24,8 +24,6 @@ As words são compostas por 2 bytes e, consequentemente, ocupam 16 bits de espa�
 
 Words possuem o funcionamento similar ao dos números inteiros, porém seu intervalo de valores vai de -32768 a +32767.
 
-Devido às particularidades da arquitetura Windows/Intel x86, os bits em cada um dos bytes da word são armazenados na forma "[little-endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))" (da esquerda para a direita), porém os bytes em si são armazenados de forma inversa (ou seja, na forma "[big endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))").
-
 <figure><img src="../.gitbook/assets/32bit-Endianess.svg.png" alt=""><figcaption><p>Demonstração do armazenamento Little-endian vs Big-endian</p></figcaption></figure>
 
 ## Números inteiros
@@ -51,8 +49,6 @@ Um número é uma estrutura com
   Uma word de ordem inferior sob o primeiro byte, 
   Uma word de ordem superior sob o terceiro byte.
 ```
-
-Os números são armazenados de trás para frente (de acordo com o formato "[big-endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))") devido à [extremidade (ordenação)](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\)) dos processadores x86.
 
 O intervalo de valores do tipo número começa no número -2147483648 chegando até ao número +2147483647.
 
@@ -127,11 +123,11 @@ Exemplos:
 
 Um ponteiro é uma variável cujo valor representa um endereço de memória.
 
-Um ponteiro é uma estrutura com 4 bytes, funcionando de forma similar a um número, no sentido que é possível efetuar operações aritméticas comuns (soma, subtração, etc).
+Um ponteiro é uma estrutura com 4 bytes, funcionando de forma similar a um número.
 
 O intervalo de endereços que pode ser representado por um ponteiro depende da arquitetura e da implementação utilizadas. Portanto, não se deve confundir o intervalo de valores representáveis com o conjunto de endereços efetivamente disponíveis ou válidos para acesso.
 
-Os endereços de memória são atualmente armazenados em ponteiros de 32 bits, de trás para frente (formato "[big-endian](https://pt.wikipedia.org/wiki/Extremidade_\(ordena%C3%A7%C3%A3o\))").&#x20;
+
 
 {% hint style="warning" %}
 Um ponteiro pode representar um endereço de memória, mas isso não significa que o endereço corresponda necessariamente a uma região acessível ou que contenha dados válidos. O programador deve garantir que os ponteiros utilizados apontem para regiões de memória apropriadas e que essas regiões permaneçam válidas durante sua utilização. Embora os ponteiros teoricamente possuam o mesmo intervalo dos números, os valores negativos não estão disponíveis para manipulação direta.&#x20;
