@@ -133,3 +133,17 @@ Subtextos contém ponteiros para os caracteres então precisamos usar a seguinte
 `O`` `**`conteúdo`**` ``deste`` `**`caractere inicial`**` ``deste`` `**`segmento inicial`**` ``deste`` `**`percorredor`**`.`
 
 É um tanto quanto prolixo, mas não há outra forma.
+
+## Algumas considerações adicionais
+
+Como visto no exemplo acima, existem várias formas de incrementar aos poucos o conteúdo do segmento inicial do percorredor. Embora a biblioteca padrão já possua algumas rotinas simples para movimentação de percorredores, muito provavelmente o programador desejará criar suas próprias rotinas.&#x20;
+
+Dependendo da necessidade do programdor ele mesmo terá que lidar
+
+* Espaços consecutivos.
+* Tabulações.
+* Quebras de linha.
+* Pontuação.
+* Strings vazias.
+* Caracteres acentuados.
+* Eliminar bytes a partir do começo do segmento inicial do percorredor.
