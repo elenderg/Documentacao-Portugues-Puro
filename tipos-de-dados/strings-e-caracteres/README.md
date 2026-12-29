@@ -61,6 +61,22 @@ Uma string é considerada <mark style="color:blue;">`em branco`</mark> se o cara
 
 As strings são alocadas dinamicamente e podem ter qualquer comprimento - mas a memória de strings é gerenciada inteiramente (e de forma muito eficiente) pelo compilador, quase como se fossem alocadas estaticamente. Em outras palavras, você não precisa se preocupar com elas, pois o compilador gerencia a alocação e desalocação de forma automática.
 
+{% hint style="info" %}
+Diferentemente da linguagem C, as strings em Português Puro não são finalizadas com o caractere nulo. Isto é, após o caractere final da string pode haver qualquer outro valor. O que determina o final da string é o endereço do caractere final.&#x20;
+{% endhint %}
+
+Caso seja necessário é possível acrescentar o caractere null para o final de uma string. Veja o exemplo abaixo:
+
+{% code overflow="wrap" lineNumbers="true" %}
+```
+Rotina para que se envie uma string para alguma bliblioteca externa:
+  Acrescente o caractere null após a string.
+  Chame a função "Nome_da_Funcao" da biblioteca "Nome_da_Biblioteca.dll" com o caractere inicial desta string solicitando um número denominado status de erro.
+```
+{% endcode %}
+
+
+
 ## Manipulando strings
 
 Na Biblioteca padrão existem diversas rotinas para manipulação de strings.
