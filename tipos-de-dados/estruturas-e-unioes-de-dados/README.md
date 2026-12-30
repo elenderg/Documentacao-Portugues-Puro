@@ -18,13 +18,13 @@ Uma string é uma estrutura com
   Um caractere final.
 ```
 
-Uma estrutura vazia ocupa **0 bits** na memória, mas você pode definir estruturas de qualquer comprimento adicionando "campos" ou "membros" ao protótipo da estrutura. Esses campos podem ser de qualquer tipo.
+Uma estrutura vazia ocupa **0 bits** na memória (Uma declaração de tipo vazia pode não consumir memória enquanto definição, mas uma instância de tamanho zero pode apresentar particularidades dependendo da implementação). O programador pode definir estruturas de qualquer comprimento adicionando "campos" ou "membros" ao protótipo da estrutura. Esses campos podem ser de qualquer tipo.
 
 O tamanho da estrutura é, em via de regra, igual à soma do tamanho de seus campos.
 
-A estrutura acima contém 02 membros do tipo ponteiro: o **caractere inicial** e o **caractere final**. Perceba que os campos não foram nomeados. Este tipo de declaração só funcionará se estes tipos já estiverem declarados previamente (caso contrário o compilador emitiria uma mensagem de erro informando que o tipo de dado declarado não foi reconhecido).
+A estrutura do exemplo acima contém 02 membros do tipo ponteiro: o **caractere inicial** e o **caractere final**. Perceba que os campos não foram explicitamente nomeados. O compilador irá atribuir o mesmo nome do tipo ao nome do campo. Porém este tipo de declaração de campo só funcionará se estes tipos já estiverem declarados previamente em algum lugar do código-fonte do projeto (caso contrário o compilador emitiria uma mensagem de erro informando que o tipo de dado declarado não foi reconhecido).
 
-É recomendado nomear os campos sempre que possível.
+Portanto é recomendado nomear os campos sempre que possível.
 
 A sintaxe geral é para declaração de campos nomeados é:
 
@@ -112,6 +112,6 @@ Observações:
 * O tamanho de uma união de dados é determinado pelo maior campo.
 * Os campos sobrepostos não precisam possuir tamanhos compatíveis.
 * É possível utilizar mais de uma sobreposição na mesma estrutura.
-* A ordem de declaração influencia a disposição na memória.
-* Como a região de memória é comparilhada pelos membros, ambos os campos ficam "ativos" quando são inicializados. Ao escrever em um campo da união e ler o outro o que irá mudar será apenas como o tipo é interpretado, não seu valor na memória.
+* A ordem de declaração dos campos de uma estrutura influencia a sua respectiva disposição na memória. O compilador tenta alinhar os campos em valores múltiplos de 4 bytes.
+* Como a região de memória é comparilhada pelos membros, ambos os campos ficam "ativos" quando são inicializados. Escrever em um campo pertencente a uma união altera o valor do campo unido e vice-versa. Ao ler o valor de um campo pertecente a uma união o que irá mudar será apenas como o tipo do dado é interpretado, não seu valor na memória.
 * Não há diferenças entre estruturas declaradas pelo programador e estruturas utilizadas para interoperabilidade com APIs externas.

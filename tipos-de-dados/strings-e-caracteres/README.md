@@ -124,7 +124,7 @@ Para percorrer ou analisar trechos de uma string, consulte [Subtextos](subtextos
 {% hint style="info" %}
 As strings não seguem a representação tradicional das strings em C: elas não precisam terminar com um caractere nulo.
 
-Uma string possui ponteiros para seu primeiro e último caracteres, ambos considerados inclusivamente. No caso de uma string vazia, os dois ponteiros apontam para o mesmo endereço nulo.
+Uma string possui ponteiros para seu primeiro e último caracteres, ambos considerados inclusivamente. No caso de uma string vazia, os dois ponteiros apontam endereços cuja diferença equivale a 4 bytes..
 
 Atribuir uma string a outra duplica os dados, em vez de compartilhar a mesma região de memória.
 
