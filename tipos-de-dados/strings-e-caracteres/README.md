@@ -75,31 +75,31 @@ Rotina para que se envie uma string para alguma bliblioteca externa:
 ```
 {% endcode %}
 
-
-
 ## Manipulando strings
 
 Na Biblioteca padrão existem diversas rotinas para manipulação de strings.
 
-Exemplos:
+Exemplos de statements:
 
-`ATRIBUA variável PARA uma string.`
+`ATRIBUA "valor literal" PARA uma string.`
 
-`ACRESCENTE algo PARA uma string.`
+`ATRIBUA a variável de exemplo PARA a string.`
 
-`INSIRA algo EM uma STRING antes de um caractere.`
+`ACRESCENTE "texto de exemplo" PARA a string.`
 
-`REMOVA O CARACTERE INICIAL DE uma string.`
+`INSIRA "foo" nesta STRING antes desse caractere de espaço.`
 
-`REMOVA O CARACTERE FINAL DE uma string.`
+`REMOVA O CARACTERE INICIAL DESSA string.`
 
-`PREENCHA uma string COM um CARACTERE USANDO uma quantidade.`
+`REMOVA O CARACTERE FINAL DESSA STRING.`
 
-`REMOVA OS CARACTERES INICIAIS DE uma string USANDO uma quantidade.`
+`PREENCHA a string COM o caractere USANDO a quantidade.`
 
-`REMOVA OS CARACTERES FINAIS DE uma string COM UMA quantidade.`
+`REMOVA OS CARACTERES INICIAIS DESSA string USANDO a quantidade.`
 
-`REMOVE OS CARACTERES DE uma string DADA uma substring.`
+`REMOVA OS CARACTERES FINAIS DESSA string COM a quantidade.`
+
+`REMOVE OS CARACTERES DESSA string usando a substring.`
 
 Você também pode alterar uma string para deixar o texto em **LETRAS MAIÚSCULAS** ou em **letras minúsculas**. (Ou alterar apenas a primeira letra para letras maiúsculas).
 
@@ -115,9 +115,9 @@ Além disso, você pode concatenar strings com strings — e outros tipos de dad
 
 Exemplo:
 
-` Atribua o nome`` `` `<mark style="color:blue;">`junto com`</mark>` `` ``o sobrenome para uma string. `
+`Atribua o nome`` `<mark style="color:blue;">`junto com`</mark>` ``o sobrenome para uma string.`
 
-` Escreva "Erro #"`` `` `<mark style="color:blue;">`junto com`</mark>` ``o número do erro`` `<mark style="color:blue;">`seguido de`</mark>` `` ``"." no console. `
+`Escreva "Erro #"`` `<mark style="color:blue;">`junto com`</mark>` ``o número do erro`` `<mark style="color:blue;">`seguido de`</mark>` ``"." no console.`
 
 Para percorrer ou analisar trechos de uma string, consulte [Subtextos](subtextos.md) e [Percorredores](percorredores.md).
 
@@ -131,7 +131,9 @@ Atribuir uma string a outra duplica os dados, em vez de compartilhar a mesma reg
 Na concatenação de valores de tipos diferentes, ocorre uma conversão interna para string. O resultado dessa conversão é armazenado em uma variável temporária, sem modificar o valor original.
 {% endhint %}
 
-O comprimento de uma string é medido em bytes. A implementação utiliza a codificação Windows-1252.
+O comprimento de uma string é medido em bytes.&#x20;
+
+A implementação atual utiliza a codificação Windows-1252.
 
 Nessa codificação, cada caractere representável ocupa exatamente um byte. Assim, por exemplo:
 
