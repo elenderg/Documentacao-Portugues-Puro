@@ -89,3 +89,47 @@ Uma unidade semântica é uma lista com
   Um tipo atual (referência),
   Um subtexto atual.
 ```
+
+Exemplo de alocação e desalocação de listas efetuada de forma manual:
+
+{% code overflow="wrap" lineNumbers="true" %}
+```
+Rotina para que se execute o programa:
+  Defina "console" como o tipo da aplicação.
+  Aloque memória para a lista de nomes.
+  Aloque memória para a lista de strings desta lista de nomes.
+  Atribua "João" para o nome desta lista de strings desta lista de nomes.
+  Escreva "Nome: " junto com o nome desta lista de strings desta lista de nomes para Stdout.
+  Destrua a lista de nomes.
+  Feche o programa.
+
+Uma lista aninhada é uma lista com
+  Uma lista de strings.
+
+Uma lista de strings é uma lista com uma string denominada nome.
+
+A lista de nomes é uma lista aninhada.
+```
+{% endcode %}
+
+Perceba no exemplo acima que:&#x20;
+
+* O programador é completamente responsável pela alocação dos elementos. Nos casos de listas dentro de listas, elas também precisam ter sua alocação feita manualmente. Portanto a alocação da lista não aloca automaticamente seus elementos.
+* O que acontece com tipos apontados por campos do tipo referência? Esses campos não são desalocadas automaticamente, o programador precisa liberar a memória que foi alocada para eles assim que julgar oportuno.
+* É possível transferir um elemento entre listas sem destruir seu conteúdo? Sim, usando os statements listados acima.
+*   O que acontece ao remover um elemento?&#x20;
+
+    1. **O elemento é desvinculado da lista:** os ponteiros dos elementos vizinhos são atualizados para que apontem diretamente um para o outro.
+    2. **A memória do elemento removido é liberada:** caso tenha sido alocada dinamicamente, deve-se chamar a rotina de desalocação correspondente.
+
+    Suponha que um elemente B tenha sido alocado no endereço `0019FF50`. depois do elemento a e antes do elemento C. Ao removê-lo:
+
+    * Os ponteiros de A e C são atualizados.
+    * A região de memória ocupada por B é devolvida ao gerenciador de memória.
+    * O conteúdo antigo de B pode continuar fisicamente presente nos mesmos endereços por algum tempo, mas essa memória não pertence mais ao elemento.
+    * O alocador poderá reutilizar aquele espaço em futuras alocações.
+
+    **Importante:** liberar a memória não significa necessariamente zerar os bytes ou devolver imediatamente a região ao sistema operacional.
+* O que acontece ao destruir uma lista que já está vazia? Embora nenhum erro seja exbibido diretamente, o programador é responsável por acompanahr o ciclo de vida das alocações que efetuou, para evitar intruções repetidas;
+* É permitido desalocar uma lista mais de uma vez? Sim, mas é desnecessário.
+* Como são tratados elementos que pertencem a mais de uma estrutura?
