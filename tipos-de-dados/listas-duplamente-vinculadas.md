@@ -114,7 +114,7 @@ A lista de nomes é uma lista aninhada.
 
 Perceba no exemplo acima que:&#x20;
 
-* O programador é completamente responsável pela alocação dos elementos. Nos casos de listas dentro de listas, elas também precisam ter sua alocação feita manualmente. Portanto a alocação da lista não aloca automaticamente seus elementos.
+* O programador é completamente responsável pela alocação dos elementos. Nos casos de listas dentro de listas, elas também precisam ter sua alocação feita manualmente. Portanto a alocação da lista não aloca automaticamente seus elementos. Já a desalocação libera não só a memória alocada para a lista, mas para seus elementos, incluindo sub-listas.
 * O que acontece com tipos apontados por campos do tipo referência? Esses campos não são desalocadas automaticamente, o programador precisa liberar a memória que foi alocada para eles assim que julgar oportuno.
 * É possível transferir um elemento entre listas sem destruir seu conteúdo? Sim, usando os statements listados acima.
 *   O que acontece ao remover um elemento?&#x20;
