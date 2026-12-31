@@ -18,11 +18,11 @@ Exemplos:
 
 `Atribua 50`` `<mark style="color:blue;">`menos`</mark>` ``a word superior para a word inferior.`
 
-`Atribua a altura`<mark style="color:blue;">`vezes`</mark>` ``3/4 à nova altura.`
+`Atribua a altura`` `<mark style="color:blue;">`vezes`</mark>` ``3/4 à nova altura.`
 
-`Atribua o comprimento`<mark style="color:blue;">`multiplicado por 2`</mark>` ``ao comprimento.`
+`Atribua o comprimento`` `<mark style="color:blue;">`multiplicado por 2`</mark>` ``ao comprimento.`
 
-`Atribua o comprimento`<mark style="color:blue;">`dividido por 2`</mark>` ``ao comprimento.`
+`Atribua o comprimento`` `<mark style="color:blue;">`dividido por 2`</mark>` ``ao comprimento.`
 
 `Atribua 1`` `<mark style="color:blue;">`mais`</mark>` ``o deslocamento para o ponteiro.`
 
@@ -48,4 +48,3 @@ Exemplos:
 `Atribua o nome`` `<mark style="color:blue;">`junto com`</mark>` ``o sobrenome para uma string.`
 
 `Atribua "José "`` `<mark style="color:blue;">`seguido de`</mark>` ``"da Silva" para a string.`
-
