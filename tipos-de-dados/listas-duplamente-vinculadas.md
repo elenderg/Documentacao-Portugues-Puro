@@ -151,4 +151,4 @@ Um cônjuge é uma pessoa.
 
 A palavra-chave `(referência)` serve para informar que o termo `cônjuge` não faz "parte" da pessoa e não deve ser destruído automaticamente quando a memória para uma lista do tipo pessoa for desalocada.
 
-Observe que a instrução `Destrua` não desaloca memória apenas da lista em si, mas também de quaisquer outros elementos pertencentes à lista, (seus campos, inclusive se forem listas). A menos que, que você defina esses campos como "(referência)
+Observe que a instrução `Desaloque memória para` não desaloca memória apenas da lista em si, mas também de quaisquer outros elementos pertencentes à lista, (seus campos, inclusive se forem listas). A menos que, que você defina esses campos como "(referência)
