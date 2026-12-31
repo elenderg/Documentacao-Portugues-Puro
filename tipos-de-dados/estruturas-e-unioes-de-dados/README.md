@@ -109,9 +109,70 @@ Sendo que cada <mark style="color:blue;">`word`</mark> será armazenada da segui
 
 Observações:
 
-* O tamanho de uma união de dados é determinado pelo maior campo.
+* Um campo pode sobrepor mais de um campo ao mesmo tempo.&#x20;
 * Os campos sobrepostos não precisam possuir tamanhos compatíveis.
 * É possível utilizar mais de uma sobreposição na mesma estrutura.
 * A ordem de declaração dos campos de uma estrutura influencia a sua respectiva disposição na memória. O compilador tenta alinhar os campos em valores múltiplos de 4 bytes.
-* Como a região de memória é comparilhada pelos membros, ambos os campos ficam "ativos" quando são inicializados. Escrever em um campo pertencente a uma união altera o valor do campo unido e vice-versa. Ao ler o valor de um campo pertecente a uma união o que irá mudar será apenas como o tipo do dado é interpretado, não seu valor na memória.
+* Como a região de memória é compartilhada pelos membros, ambos os campos ficam "ativos" quando são inicializados. Escrever em um campo pertencente a uma união altera o valor dos campos unidos e vice-versa. Ao ler o valor de um campo pertecente a uma união o que irá mudar será apenas como o tipo do dado é interpretado, não seu valor na memória.
 * Não há diferenças entre estruturas declaradas pelo programador e estruturas utilizadas para interoperabilidade com APIs externas.
+
+Exemplo:
+
+{% code overflow="wrap" lineNumbers="true" %}
+```
+[TIPOS]
+Um número é uma estrutura com
+  Um byte denominado primeiro byte,
+  Um byte denominado segundo byte,
+  Um byte denominado terceiro byte,
+  Um byte denominado quarto byte, \ 4 bytes = 32 bits
+  Uma word denominada word de ordem inferior sob o primeiro byte,
+  Uma word denominada word de ordem superior sob o terceiro byte. \ A word de ordem superior vem depois devido à extremidade (ordenação) dos processadores x86
+
+[VARIÁVEIS GLOBAIS]
+
+O teste é um número.
+
+[ROTINAS]
+
+Rotina para que se execute o programa:
+  Demonstre o uso de união de dados usando o teste.
+
+Rotina para que se demonstre o uso de união de dados usando um número:
+  Atribua 01 [$01] para o primeiro byte deste teste.
+  Atribua 02 [$02] para o segundo byte deste teste.
+  Atribua 03 [$03] para o terceiro byte deste teste.
+  Atribua 04 [$04] para o quarto byte deste teste.
+  Converta o teste para uma cifra hexadecimal denominada cifra de teste.
+  Converta o primeiro byte deste teste para uma cifra hexadecimal denominada primeira cifra.
+  Converta o segundo byte deste teste para uma cifra hexadecimal denominada segunda cifra.
+  Converta o terceiro byte deste teste para uma cifra hexadecimal denominada terceira cifra.
+  Converta o quarto byte deste teste para uma cifra hexadecimal denominada quarta cifra.
+  Escreva "O valor hexadecimal do número de teste é: " junto com a cifra de teste junto com o texto CRLF para STDOUT.
+  Escreva "O valor hexadecimal do primeiro byte do número de teste é: " junto com a primeira cifra junto com o texto CRLF para STDOUT.
+  Escreva "O valor hexadecimal do segundo byte do número de teste é: " junto com a segunda cifra junto com o texto CRLF para STDOUT.
+  Escreva "O valor hexadecimal do terceiro byte do número de teste é: " junto com a terceira cifra junto com o texto CRLF para STDOUT.
+  Escreva "O valor hexadecimal do quarto byte do número de teste é: " junto com a quarta cifra junto com o texto CRLF para STDOUT.
+  Escreva "O valor da word de ordem inferior do número de teste é: " junto com a word de ordem inferior deste teste junto com o texto CRLF para STDOUT.
+  Escreva "O valor da word de ordem superior do número de teste é: " junto com a word de ordem superior deste teste junto com o texto CRLF para STDOUT.
+```
+{% endcode %}
+
+A saída será:
+
+{% code overflow="wrap" lineNumbers="true" %}
+```
+ O valor hexadecimal do número de teste é: 04030201
+ O valor hexadecimal do primeiro byte do número de teste é: 01
+ O valor hexadecimal do segundo byte do número de teste é: 02
+ O valor hexadecimal do terceiro byte do número de teste é: 03
+ O valor hexadecimal do quarto byte do número de teste é: 04
+ O valor da word de ordem inferior do número de teste é: 0201
+ O valor da word de ordem superior do número de teste é: 0403
+```
+{% endcode %}
+
+Perceba que a união de dados da `word de ordem inferior` englobou tanto o `primeiro byte` quanto o `segundo byte` da estrutura `número`.
+
+Alterar o valor dos bytes diretamente alterou o valor das words, e consequentemente o valor final da variável `teste`.
+
