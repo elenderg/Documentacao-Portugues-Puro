@@ -132,4 +132,23 @@ Perceba no exemplo acima que:&#x20;
     **Importante:** liberar a memória não significa necessariamente zerar os bytes ou devolver imediatamente a região ao sistema operacional.
 * O que acontece ao destruir uma lista que já está vazia? Embora nenhum erro seja exbibido diretamente, o programador é responsável por acompanahr o ciclo de vida das alocações que efetuou, para evitar intruções repetidas;
 * É permitido desalocar uma lista mais de uma vez? Sim, mas é desnecessário.
-* Como são tratados elementos que pertencem a mais de uma estrutura?
+
+## Usando a palavra-chave "(referência)"
+
+Observe o código de exemplo abaixo:
+
+{% code overflow="wrap" lineNumbers="true" %}
+```
+Uma pessoa é uma lista com
+  Um nome,
+  Um endereço,
+  Um byte denominado gênero e 
+  Um cônjuge (referência).
+
+Um cônjuge é uma pessoa.
+```
+{% endcode %}
+
+A palavra-chave `(referência)` serve para informar que o termo `cônjuge` não faz "parte" da pessoa e não deve ser destruído automaticamente quando a memória para uma lista do tipo pessoa for desalocada.
+
+Observe que a instrução `Destrua` não desaloca memória apenas da lista em si, mas também de quaisquer outros elementos pertencentes à lista, (seus campos, inclusive se forem listas). A menos que, que você defina esses campos como "(referência)

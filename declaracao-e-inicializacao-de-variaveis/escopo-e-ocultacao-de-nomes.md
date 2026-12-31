@@ -9,15 +9,19 @@ description: >-
 
 #### Exemplo
 
+{% code overflow="wrap" lineNumbers="true" %}
+```
 O número variável é um número igual a 3.
 
-Rotina para que se faça algo:\
-Atribua 2 para um número denominado número variável.\
-Escreva o número variável para StdOut.
+Rotina para que se faça algo:
+  Atribua 2 para um número denominado número variável.
+  Escreva o número variável para StdOut.
+```
+{% endcode %}
 
 O valor exibido será:
 
-2
+`2`
 
 Dentro da rotina, a variável local oculta a variável global.
 
@@ -29,8 +33,12 @@ Por esse motivo, não é permitido declarar uma variável local utilizando o mes
 
 Exemplo:
 
-Rotina para que se faça algo com um número denominado valor:\
-Atribua 2 para um número denominado valor.
+{% code overflow="wrap" lineNumbers="true" %}
+```
+Rotina para que se faça algo com um número denominado valor:
+  Atribua 2 para um número denominado valor.
+```
+{% endcode %}
 
 O código acima produz um erro de compilação.
 
