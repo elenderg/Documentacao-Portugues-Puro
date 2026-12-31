@@ -20,7 +20,7 @@
   * [Conversão de tipos](tipos-de-dados/conversao-de-tipos.md)
 * [Quando criar um novo tipo](quando-criar-um-novo-tipo.md)
 * [Operadores](operadores/README.md)
-  * [Precedência e ordem de avaliação](operadores/precedencia-e-ordem-de-avaliacao-de-operadores.md)
+  * [Precedência e ordem de avaliação de operadores](operadores/precedencia-e-ordem-de-avaliacao-de-operadores.md)
 * [Laços e Desvios condicionais](lacos-e-desvios-condicionais/README.md)
   * [Lidando com vazamentos de memória em laços](lacos-e-desvios-condicionais/lidando-com-vazamentos-de-memoria-em-lacos.md)
 * [Usando a preposição "de"](usando-a-preposicao-de.md)
